@@ -38,4 +38,66 @@ Dado el intervalo de tiempo en el cual se está trabajando, no es posible genera
 
 Por otro lado, para estar en la etapa 2, los requerimientos ya fueron concebidos, la oportunidad ya fue presentada y estos pasaron a ser acotados y aceptados para su realización y producción.
 
- 
+Los Alphas a avanzar serán
+
+Requirements:
+
+    Hablar con todos los involucrados para entender qué necesitan del proyecto.
+    Usar entrevistas y encuestas para entender qué quieren los usuarios.
+    Escribir todos los requisitos de forma clara y fácil de entender.
+    Decidir qué requisitos son más importantes y posibles de hacer.
+    Revisar los requisitos con los involucrados para asegurarnos de que sean correctos.
+
+Software System:
+
+    Mirar bien cómo está hecho el sistema y juntar toda la información importante.
+    Decidir quién va a escribir sobre el sistema.
+    Usar herramientas como wikis o documentos en línea para escribir sobre el sistema.
+    Ver qué partes del sistema necesitan más explicación y escribir sobre ellas primero.
+    Revisar lo que escribimos para asegurarnos de que esté bien.
+    Actualizar lo que escribimos cuando el sistema cambie.
+
+En cuanto a los riesgos son los siguientes:
+
+Riesgos para "Requerimientos":
+
+    Definición incompleta de los requisitos
+        Descripción del Riesgo: Los requisitos del proyecto podrían no estar completamente definidos, lo que podría llevar a malentendidos y cambios frecuentes durante el desarrollo.
+        Objetivo Afectado: Alcance del proyecto.
+        Impacto: Alto.
+        Probabilidad de Ocurrencia: Media.
+        Medidas de Mitigación: Realizar sesiones de trabajo colaborativo con todos los stakeholders para definir claramente los objetivos y requisitos del proyecto, y establecer un proceso de revisión y validación de los requisitos.
+        Estado del Riesgo: Activo y no mitigado.
+
+    Priorización incorrecta de los requisitos
+        Descripción del Riesgo: Los requisitos podrían no ser priorizados adecuadamente, lo que podría llevar a una asignación ineficiente de recursos y retrasos en la entrega.
+        Objetivo Afectado: Planificación del proyecto.
+        Impacto: Medio.
+        Probabilidad de Ocurrencia: Media.
+        Medidas de Mitigación: Utilizar técnicas de priorización adecuadas, como la matriz de priorización, y realizar revisiones regulares con los stakeholders para ajustar las prioridades según sea necesario.
+        Estado del Riesgo: Activo y no mitigado.
+
+Riesgos para "Software System":
+
+    Falta de documentación del sistema
+        Descripción del Riesgo: La falta de documentación completa del sistema podría dificultar la comprensión y el mantenimiento del mismo, así como la colaboración entre el equipo.
+        Objetivo Afectado: Mantenibilidad del producto.
+        Impacto: Alto.
+        Probabilidad de Ocurrencia: Alta.
+        Medidas de Mitigación: Asignar responsabilidades claras dentro del equipo para la tarea de documentación del sistema y utilizar herramientas adecuadas para organizar y mantener la documentación.
+        Estado del Riesgo: Activo y no mitigado.
+
+    Revisión insuficiente de la documentación del sistema
+        Descripción del Riesgo: La documentación del sistema podría no ser revisada y validada adecuadamente, lo que podría llevar a errores y omisiones en la documentación.
+        Objetivo Afectado: Precisión de la documentación.
+        Impacto: Medio.
+        Probabilidad de Ocurrencia: Media.
+        Medidas de Mitigación: Establecer un proceso de revisión y validación de la documentación del sistema, involucrando a los miembros del equipo y a otros stakeholders relevantes.
+        Estado del Riesgo: Activo y no mitigado.
+
+Orden de Riesgos en Base a su Exposición:
+
+    Falta de documentación del sistema (Impacto Alto, Probabilidad Alta).
+    Definición incompleta de los requisitos (Impacto Alto, Probabilidad Media).
+    Priorización incorrecta de los requisitos (Impacto Medio, Probabilidad Media).
+    Revisión insuficiente de la documentación del sistema (Impacto Medio, Probabilidad Media)
