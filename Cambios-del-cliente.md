@@ -1,4 +1,4 @@
-Objetivos:
+# Objetivos:
 Crear un sistema el cual, a partir de una descripción para la realización de un taller, se obtengan distintos talleristas e insumos necesarios
 para poder llevar a cabo este además de facilitar y optimizar el contacto con los talleristas seleccionados.
 
