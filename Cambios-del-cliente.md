@@ -4,10 +4,10 @@ para poder llevar a cabo este además de facilitar y optimizar el contacto con l
 
 # Criterios de Aceptación:
 
-1. Entregar la lista de talleristas acorde a la descripción del taller parasu próxima realización.
-2. Entregar información relevante de los insumos necesarios según la descripción entregada del taller.
-3. Guardar el historio de las consultas realizadas con sus respectivos talleres y/o insumos relacionados a esta.
-4. Optimización de envio de mensaje por defecto al tallerista/profesor para poder contactarlo y organizar el taller .
+- Entregar la lista de talleristas acorde a la descripción del taller parasu próxima realización.
+- Entregar información relevante de los insumos necesarios según la descripción entregada del taller.
+- Guardar el historio de las consultas realizadas con sus respectivos talleres y/o insumos relacionados a esta.
+- Optimización de envio de mensaje por defecto al tallerista/profesor para poder contactarlo y organizar el taller .
 
 # Actores relevantes:
 
