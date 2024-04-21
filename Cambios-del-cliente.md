@@ -11,13 +11,13 @@ para poder llevar a cabo este además de facilitar y optimizar el contacto con l
 
 # Actores relevantes:
 
-1. Ejecutivo Apprende
-2. Sistema de Reconocimiento de texto (Open AI)
-3. Sistema de Búsqueda (Google, Amazon, Bing)
-4. Fuente de Tallerista
-5. Fuente de Insumos
-6. Fuente de redes sociales
-7. Talleristas/Profesor
+- Ejecutivo Apprende
+- Sistema de Reconocimiento de texto (Open AI)
+- Sistema de Búsqueda (Google, Amazon, Bing)
+- Fuente de Tallerista
+- Fuente de Insumos
+- Fuente de redes sociales
+- Talleristas/Profesor
 
 # Diagrama de contexto:
 
