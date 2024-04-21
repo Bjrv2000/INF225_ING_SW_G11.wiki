@@ -2,7 +2,7 @@
 Crear un sistema el cual, a partir de una descripción para la realización de un taller, se obtengan distintos talleristas e insumos necesarios
 para poder llevar a cabo este además de facilitar y optimizar el contacto con los talleristas seleccionados.
 
-Criterios de Aceptación:
+# Criterios de Aceptación:
 
 -Entregar la lista de talleristas acorde a la descripción del taller para
 su próxima realización.
@@ -11,7 +11,7 @@ entregada del taller.
 -Guardar el historio de las consultas realizadas con sus respectivos talleres y/o insumos relacionados a esta.
 -Optimización de envio de mensaje por defecto al tallerista/profesor para poder contactarlo y organizar el taller .
 
-Actores relevantes:
+# Actores relevantes:
 
 -Ejecutivo Apprende
 -Sistema de Reconocimiento de texto (Open AI)
@@ -21,10 +21,10 @@ Actores relevantes:
 -Fuente de redes sociales
 -Talleristas/Profesor
 
-Diagrama de contexto:
+# Diagrama de contexto:
 
 
-Modelo de dominio:
+# Modelo de dominio:
 
 
-Proceso descrito por el cliente:
+# Proceso descrito por el cliente:
