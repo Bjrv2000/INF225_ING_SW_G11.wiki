@@ -1,6 +1,6 @@
 # Objetivos:
 Crear un sistema el cual, a partir de una descripción para la realización de un taller, se obtengan distintos talleristas e insumos necesarios
-para poder llevar a cabo este además de facilitar y optimizar el contacto con los talleristas seleccionados.
+para poder llevar a cabo este además de facilitar y optimizar el contacto con los talleristas seleccionados, permitiendo a estos últimos también proponer sus propios talleres. Con esta plataforma, se pretende optimizar todo el proceso, desde la planificación hasta la ejecución, brindando una herramienta integral para la gestión eficiente de talleres.
 
 # Criterios de Aceptación:
 
