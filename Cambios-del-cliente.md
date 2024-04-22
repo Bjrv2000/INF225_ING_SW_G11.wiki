@@ -28,6 +28,14 @@ para poder llevar a cabo este además de facilitar y optimizar el contacto con l
 
 # Proceso descrito por el cliente:
 
+
+El sistema que se propone crear debe permitir:
+
+    Consultar talleristas ideales y su contacto
+    Consultar insumos, sus precios y enlaces de compra
+    Registrar un histórico de búsquedas, resultados y gestiones
+
+el proceso de selección debe ser mediante una via de comunicacion en donde el tallerista y el ejecutivo puedan intercambiar sus ideas de como realizar el taller o los insumos que se pueden necesitar
 # Selección de Historia de Usuario:
 
 Para la historia de usuario que vamos a implementar en el Hito 2 . Es la Obtención de Insumos Principalmente Este requisito es fundamental ya que el cliente lo ha especificado como una prioridad, además de ser una tarea que fue quedada en el backlog del semestre pasado.
