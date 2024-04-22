@@ -21,11 +21,10 @@ para poder llevar a cabo este además de facilitar y optimizar el contacto con l
 
 # Diagrama de contexto:
 
+![imagen](https://github.com/Bjrv2000/INF225_ING_SW_G11/assets/111478934/c0712354-e147-4ccc-84a0-b19f77a20d1e)
 
 # Modelo de dominio:
-![imagen](https://github.com/Bjrv2000/INF225_ING_SW_G11/assets/111478934/c0712354-e147-4ccc-84a0-b19f77a20d1e)
-![imagen](https://github.com/Bjrv2000/INF225_ING_SW_G11/assets/111478934/50ad75e3-2f0f-435c-aef4-79dafc3f0dd0)
-
+![imagen](https://github.com/Bjrv2000/INF225_ING_SW_G11/assets/111478934/ec0ff145-4d13-4d7c-a632-d46da6f6f54f)
 
 # Proceso descrito por el cliente:
 
