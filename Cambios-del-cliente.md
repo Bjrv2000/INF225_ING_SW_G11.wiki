@@ -30,4 +30,4 @@ para poder llevar a cabo este además de facilitar y optimizar el contacto con l
 
 # Selección de Historia de Usuario:
 
-Para la historia de usuario que vamos a implementar en el Hito 2 . Es la Obtención de Insumos Principalmente Este requisito es fundamental ya que el cliente lo ha especificado como una prioridad, además de ser una tarea pendiente desde el semestre pasado.
+Para la historia de usuario que vamos a implementar en el Hito 2 . Es la Obtención de Insumos Principalmente Este requisito es fundamental ya que el cliente lo ha especificado como una prioridad, además de ser una tarea que fue quedada en el backlog del semestre pasado.
