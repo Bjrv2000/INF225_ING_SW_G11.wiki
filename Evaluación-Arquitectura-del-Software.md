@@ -19,8 +19,8 @@ Decisiones de Arquitectura: La solución debe incluir un módulo de registro de 
 
 
 2. Análisis de cómo el diseño aborda los requisitos derivados de los concerns
-Optimización del Proceso de Selección: El diseño actual incluye un motor de búsqueda optimizado y una base de datos bien estructurada que permite la rápida recuperación de información relevante. Sin embargo, se podría mejorar la eficiencia mediante el uso de índices y algoritmos de búsqueda avanzados.
-Facilitación del Contacto: La solución incorpora funcionalidades de mensajería en tiempo real y notificaciones. No obstante, se podría mejorar la interfaz de usuario para hacerla más intuitiva y fácil de usar, quizás mediante pruebas de usabilidad y retroalimentación continua de los usuarios.
-Registro Histórico: Se cuenta con un módulo de registro de auditoría, pero es importante asegurar que la seguridad y el acceso controlado estén implementados correctamente. Podría ser necesario realizar auditorías de seguridad y pruebas de penetración para garantizar la protección de datos.
+**Optimización del Proceso de Selección:** El diseño actual incluye un motor de búsqueda optimizado y una base de datos bien estructurada que permite la rápida recuperación de información relevante. Sin embargo, se podría mejorar la eficiencia mediante el uso de índices y algoritmos de búsqueda avanzados.
+**Facilitación del Contacto:** La solución incorpora funcionalidades de mensajería en tiempo real y notificaciones. No obstante, se podría mejorar la interfaz de usuario para hacerla más intuitiva y fácil de usar, quizás mediante pruebas de usabilidad y retroalimentación continua de los usuarios.
+**Registro Histórico:** Se cuenta con un módulo de registro de auditoría, pero es importante asegurar que la seguridad y el acceso controlado estén implementados correctamente. Podría ser necesario realizar auditorías de seguridad y pruebas de penetración para garantizar la protección de datos.
 3. Trade-offs necesarios y potenciales riesgos asociados
 Trade-off entre Eficiencia y Complejidad: Implementar algoritmos de búsqueda avanzados puede aumentar la complejidad del sistema. Se debe encontrar un equilibrio entre la velocidad de respuesta y la facilidad de mantenimiento.
