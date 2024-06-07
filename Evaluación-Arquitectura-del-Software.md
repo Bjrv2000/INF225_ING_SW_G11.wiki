@@ -1,7 +1,7 @@
 **1. Concerns importantes del cliente**
 **Optimización del Proceso de Selección de Talleristas e Insumos**
 
-Impacto en Atributos de Calidad: Eficiencia y usabilidad.
+**Impacto en Atributos de Calidad**: Eficiencia y usabilidad.
 Explicación: El cliente necesita un sistema que permita consultar talleristas ideales e insumos necesarios para talleres de manera eficiente. Esto impacta directamente la eficiencia del sistema, ya que se debe proporcionar una lista de opciones relevantes de manera rápida y precisa.
 Decisiones de Arquitectura: La arquitectura debe incluir un motor de búsqueda optimizado y una base de datos bien estructurada para almacenar y acceder rápidamente a la información de los talleristas y sus insumos.
 
